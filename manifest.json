@@ -1,0 +1,22 @@
+{
+  "id": "org.hilay.tv.custom.v1",
+  "version": "1.0.0",
+  "name": "Hilay TV - Custom",
+  "description": "Events, Sports, Entertainment, and Kids channels.",
+  "resources": ["stream", "meta", "catalog"],
+  "types": ["tv"],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "hilay_catalog",
+      "name": "Hilay TV Channels",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Events", "Sports", "Entertainment", "Kids"]
+        }
+      ]
+    }
+  ],
+  "idPrefixes": ["TVMaldives", "TVMaldivessd", "TVMaldivesbkp", "MMTV", "PSM", "RaajjeTV", "SSTV", "MaldivesNETMusic", "HospitalityTV", "RelaxTV", "vom", "dfm", "dheenugeadu", "aslu", "vtv", "SkyNewsSports", "Bloomburg", "Cheddar", "Munnaaru", "DhaarisTV", "Channel13", "Yes", "SanguTV", "Peacetv", "Reuters", "AlJazeera", "AlMayadeen", "CNN", "BBC", "RT", "Kix", "Kplus", "KBSWorld", "HRTV", "FashionTV", "FashionTVUHD", "GBNews", "DWEnglish", "SkyNewsAu", "NBCNow", "ScrippsNews", "CNAInternational", "AlArabiya", "NDTV24x7", "NHKWorldJapan", "RTFrance", "TV5MondeInfo", "SonyKal", "SonyMax", "SonySab", "Starplus", "StarGold", "Starbharat", "colourshd", "Zeetvhd", "zeecinema", "stargoldsel", "SEThd", "setpk", "MTVbeatshd", "MTVHD", "musicindia", "MuseumTV", "Loupe4k", "WorldFishingNet", "AlQuranTV", "Islamch", "RTPInternational", "TraceSportsStars", "TraceUrbanMusic", "traceuk", "balle", "9xjalwa", "hindihits", "E24", "CountryMusic",
